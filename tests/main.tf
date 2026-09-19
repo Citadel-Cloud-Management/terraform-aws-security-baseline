@@ -26,15 +26,15 @@ module "test" {
   config_all_supported_resource_types = true
 
   # CloudTrail
-  enable_cloudtrail                       = true
-  cloudtrail_enable_log_file_validation   = true
-  cloudtrail_is_multi_region              = true
-  cloudtrail_include_global_events        = true
-  cloudtrail_enable_insights              = true
+  enable_cloudtrail                     = true
+  cloudtrail_enable_log_file_validation = true
+  cloudtrail_is_multi_region            = true
+  cloudtrail_include_global_events      = true
+  cloudtrail_enable_insights            = true
 
   # Macie
-  enable_macie                        = true
-  macie_finding_publishing_frequency  = "FIFTEEN_MINUTES"
+  enable_macie                       = true
+  macie_finding_publishing_frequency = "FIFTEEN_MINUTES"
 
   # IAM Access Analyzer
   enable_access_analyzer = true
@@ -44,12 +44,12 @@ module "test" {
   enable_detective = false
 
   # IAM Password Policy
-  enable_iam_password_policy       = true
-  password_policy_min_length       = 14
-  password_policy_require_symbols  = true
-  password_policy_require_numbers  = true
+  enable_iam_password_policy        = true
+  password_policy_min_length        = 14
+  password_policy_require_symbols   = true
+  password_policy_require_numbers   = true
   password_policy_require_uppercase = true
   password_policy_require_lowercase = true
-  password_policy_max_age          = 90
-  password_policy_reuse_prevention = 24
+  password_policy_max_age           = 90
+  password_policy_reuse_prevention  = 24
 }

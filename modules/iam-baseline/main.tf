@@ -92,9 +92,9 @@ data "aws_iam_policy_document" "security_audit_assume" {
 resource "aws_iam_role" "security_audit" {
   count = var.create_security_audit_role ? 1 : 0
 
-  name               = "${var.name_prefix}-security-audit"
-  path               = "/security/"
-  assume_role_policy = data.aws_iam_policy_document.security_audit_assume[0].json
+  name                 = "${var.name_prefix}-security-audit"
+  path                 = "/security/"
+  assume_role_policy   = data.aws_iam_policy_document.security_audit_assume[0].json
   max_session_duration = 3600
 
   tags = merge(var.tags, {

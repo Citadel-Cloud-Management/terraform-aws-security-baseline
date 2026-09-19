@@ -50,21 +50,21 @@ module "security_baseline" {
   enable_detective = true
 
   # IAM Password Policy - CIS-compliant
-  enable_iam_password_policy         = true
-  password_policy_min_length         = 14
-  password_policy_require_symbols    = true
-  password_policy_require_numbers    = true
-  password_policy_require_uppercase  = true
-  password_policy_require_lowercase  = true
-  password_policy_max_age            = 90
-  password_policy_reuse_prevention   = 24
+  enable_iam_password_policy        = true
+  password_policy_min_length        = 14
+  password_policy_require_symbols   = true
+  password_policy_require_numbers   = true
+  password_policy_require_uppercase = true
+  password_policy_require_lowercase = true
+  password_policy_max_age           = 90
+  password_policy_reuse_prevention  = 24
 
   tags = {
-    Project       = "security-baseline"
-    Environment   = "production"
-    ManagedBy     = "terraform"
-    Compliance    = "cis-1.4"
-    CostCenter    = "security"
+    Project     = "security-baseline"
+    Environment = "production"
+    ManagedBy   = "terraform"
+    Compliance  = "cis-1.4"
+    CostCenter  = "security"
   }
 }
 
